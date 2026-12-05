@@ -66,6 +66,7 @@ Each has a free plan with daily limits.
 - [Elicit](https://elicit.com) - Finds research papers and pulls the findings into a table.
 - [Consensus](https://consensus.app) - Answers a question from published research.
 - [Semantic Scholar](https://www.semanticscholar.org) - A free search engine for scientific papers, from a non-profit institute.
+- [JournalCompass](https://journalcompass.com/) - Free bilingual journal search with CAS quartiles, impact factors, review times, APCs and an AI journal matcher, covering 43,499 journals.
 - [Wolfram Alpha](https://www.wolframalpha.com) - Computes answers in mathematics, science and data; not a language model.
 
 ## Writing code
