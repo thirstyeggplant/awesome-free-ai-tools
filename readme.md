@@ -62,6 +62,7 @@ Each has a free plan with daily limits.
 - [Grammarly](https://www.grammarly.com) - Checks spelling, grammar and tone as you type.
 - [LanguageTool](https://languagetool.org) - An open-source grammar and style checker for many languages.
 - [QuillBot](https://quillbot.com) - Rewords and summarises text.
+- [ReMynd](https://remyndai.com) - macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.
 - [DeepL](https://www.deepl.com) - Translates between languages with care for how sentences sound.
 - [Elicit](https://elicit.com) - Finds research papers and pulls the findings into a table.
 - [Consensus](https://consensus.app) - Answers a question from published research.
