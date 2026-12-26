@@ -29,6 +29,7 @@ Each has a free plan with daily limits.
 - [Meta AI](https://www.meta.ai) - Meta's assistant, also inside WhatsApp and Instagram.
 - [Duck.ai](https://duck.ai) - DuckDuckGo's door to several companies' models, with no account.
 - [Poe](https://poe.com) - Many companies' models in one place, with a daily allowance.
+- [Seb AI](https://sebaioffical.lovable.app) - Free AI chat assistant with no sign-up needed; free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, API with tools and reasoning supported, all models trained by Seb AI Inc.
 
 ## Pictures
 
