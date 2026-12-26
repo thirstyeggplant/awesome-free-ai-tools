@@ -106,6 +106,7 @@ Free for good, private, and working without the internet; they need a fairly rec
 - [Artificial Analysis](https://artificialanalysis.ai) - Independent measurements of models' quality, speed and price.
 - [There's An AI For That](https://theresanaiforthat.com) - A large directory of AI tools by task.
 - [Futurepedia](https://www.futurepedia.io) - A directory of AI tools with a filter for free ones.
+- [Shuka Planet (数卡星球)](https://shukaplanet.com/) - Compares public prices for AI subscriptions such as ChatGPT Plus in China; the operator also sells subscriptions itself, with its own offers labelled separately.
 
 ## Learning
 
