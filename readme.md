@@ -56,6 +56,7 @@ Each has a free plan with daily limits.
 - [Adobe Podcast](https://podcast.adobe.com) - Cleans up a voice recording so it sounds as if made in a studio.
 - [NotebookLM](https://notebooklm.google.com) - Google's notebook that answers from the documents you give it and can turn them into a spoken summary.
 - [Otter](https://otter.ai) - Transcribes meetings as they happen.
+- [VidTidy](https://vidtidy.cn) - Cleans your own video and images: removes burned-in subtitles, watermarks and logos, restores quality and old photos, and checks AI media traces; new accounts get 50 free credits, then paid credits.
 
 ## Writing, study and research
 
@@ -106,6 +107,7 @@ Free for good, private, and working without the internet; they need a fairly rec
 - [Artificial Analysis](https://artificialanalysis.ai) - Independent measurements of models' quality, speed and price.
 - [There's An AI For That](https://theresanaiforthat.com) - A large directory of AI tools by task.
 - [Futurepedia](https://www.futurepedia.io) - A directory of AI tools with a filter for free ones.
+- [TokenFind](https://tokenfind.cn) - A Chinese directory comparing LLM API free quotas and prices across 330+ platforms; it does not sell top-ups, and prices are as listed by each provider.
 
 ## Learning
 
